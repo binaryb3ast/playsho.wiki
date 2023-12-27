@@ -22,7 +22,52 @@ For developers interested in contributing code to PlaySho, follow these steps:
 
 #### Clone Your Fork
 
+Fork the repository to your GitHub account by clicking on the "Fork" button on the top right of the repository page.
+
+Next, clone your fork to your local machine using the following command:
+
 ```bash
 git clone https://github.com/your-username/playsho.git
+
 cd playsho
 ```
+
+#### Create a New Branch
+
+Create a new branch for your feature or bug fix:
+
+```bash
+git checkout -b feature/your-feature-name
+```
+
+#### Make Changes
+
+Make your code changes and ensure they adhere to our coding standards.
+
+#### Test Locally
+
+Test your changes locally to ensure they work as expected.
+
+#### Commit and Push
+
+```bash
+git add .
+
+git commit -m "Add your commit message here"
+
+git push origin feature/your-feature-name
+```
+#### Create a Pull Request
+
+Visit the Pull Requests page in your repository and click on "New Pull Request." Provide a clear description of your changes and submit the pull request.
+
+### 4. Documentation
+Improving documentation is another valuable way to contribute. If you find areas where documentation can be enhanced or if you have written guides, feel free to submit a pull request.
+
+### Code of Conduct
+Please review our Code of Conduct before contributing. We aim to create a welcoming and inclusive community.
+
+### License
+By contributing to PlaySho, you agree that your contributions will be licensed under the Your License Name license.
+
+Thank you for considering contributing to PlaySho! 🚀
