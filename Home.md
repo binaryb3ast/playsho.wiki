@@ -1,1 +1,38 @@
-Welcome to the playsho wiki!
+# Welcome to PlaySho Wiki
+
+Transform your movie nights into a cinematic experience with PlaySho! Watch a single video together with friends, no matter where they are. Create a virtual cinema, generate a shared stream link, and enjoy synchronized playback for an immersive movie-watching experience.
+
+## How It Works
+
+1. **Create Cinema Room:**
+   - Set up your virtual cinema room and customize it for the perfect movie night ambiance.
+
+2. **Choose Your Movie:**
+   - Select a single video for everyone to enjoy together.
+
+3. **Generate Stream Link:**
+   - Generate a unique stream link and share it with friends.
+
+4. **Watch Together:**
+   - Experience the magic of synchronized playback as you watch a single video together in real-time.
+
+## Download
+
+[Download PlaySho](#) (Add the link to your download page)
+
+## Getting Started
+
+(Add links to relevant documentation or guides for users to get started)
+
+## Contributing
+
+(Provide guidelines on how others can contribute to the project)
+
+## License
+
+This project is licensed under the [Your License Name](#) License - see the [LICENSE.md](LICENSE.md) file for details.
+
+## Contact Information
+
+(Include your contact information or links to social media profiles for questions or feedback)
+
