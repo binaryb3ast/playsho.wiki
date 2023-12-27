@@ -22,7 +22,9 @@ Transform your movie nights into a cinematic experience with PlaySho! Watch a si
 
 ## Getting Started
 
-(Add links to relevant documentation or guides for users to get started)
+```bash
+git clone https://github.com/behnamnasehi/playsho.git
+```
 
 ## Contributing
 
