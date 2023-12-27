@@ -30,7 +30,7 @@ Transform your movie nights into a cinematic experience with PlaySho! Watch a si
 
 ## License
 
-This project is licensed under the [Your License Name](https://github.com/behnamnasehi/playsho/blob/master/LICENSE) License - see the [LICENSE.md](https://github.com/behnamnasehi/playsho/blob/master/LICENSE) file for details.
+This project is licensed under the [Apache License 2.0](https://github.com/behnamnasehi/playsho/blob/master/LICENSE) License - see the [LICENSE.md](https://github.com/behnamnasehi/playsho/blob/master/LICENSE) file for details.
 
 ## Contact Information
 
