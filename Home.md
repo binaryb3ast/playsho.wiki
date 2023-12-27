@@ -26,11 +26,11 @@ Transform your movie nights into a cinematic experience with PlaySho! Watch a si
 
 ## Contributing
 
-We encourage contributions from everyone, whether you are a developer, designer, tester, or enthusiast. [Here are the link you can contribute.](https://github.com/behnamnasehi/playsho/blob/master/LICENSE)
+We encourage contributions from everyone, whether you are a developer, designer, tester, or enthusiast. [Here are the link you can contribute.](https://github.com/behnamnasehi/playsho/wiki/Contributing)
 
 ## License
 
-This project is licensed under the [Apache License 2.0](https://github.com/behnamnasehi/playsho/blob/master/LICENSE) License - see the [LICENSE.md](https://github.com/behnamnasehi/playsho/wiki/Contributing) file for details.
+This project is licensed under the [Apache License 2.0](https://github.com/behnamnasehi/playsho/blob/master/LICENSE) License - see the [LICENSE.md](https://github.com/behnamnasehi/playsho/blob/master/LICENSE) file for details.
 
 ## Contact Information
 
