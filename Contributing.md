@@ -16,11 +16,11 @@ Have an idea for a new feature or improvement? Feel free to share it with us on 
 
 For developers interested in contributing code to PlaySho, follow these steps:
 
-#### Fork the Repository
+#### - Fork the Repository
 
 1. Click on the "Fork" button at the top of the [PlaySho repository](https://github.com/behnamnasehi/playsho) to create your fork.
 
-#### Clone Your Fork
+#### - Clone Your Fork
 
 Fork the repository to your GitHub account by clicking on the "Fork" button on the top right of the repository page.
 
@@ -32,7 +32,7 @@ git clone https://github.com/behnamnasehi/playsho.git
 cd playsho
 ```
 
-#### Create a New Branch
+#### - Create a New Branch
 
 Create a new branch for your feature or bug fix:
 
@@ -40,15 +40,15 @@ Create a new branch for your feature or bug fix:
 git checkout -b feature/your-feature-name
 ```
 
-#### Make Changes
+#### - Make Changes
 
 Make your code changes and ensure they adhere to our coding standards.
 
-#### Test Locally
+#### - Test Locally
 
 Test your changes locally to ensure they work as expected.
 
-#### Commit and Push
+#### - Commit and Push
 
 ```bash
 git add .
@@ -57,7 +57,7 @@ git commit -m "Add your commit message here"
 
 git push origin feature/your-feature-name
 ```
-#### Create a Pull Request
+#### - Create a Pull Request
 
 Visit the Pull Requests page in your repository and click on "New Pull Request." Provide a clear description of your changes and submit the pull request.
 
