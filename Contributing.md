@@ -6,11 +6,11 @@ Welcome to PlaySho! We appreciate your interest in contributing to our project. 
 
 ### 1. Reporting Bugs
 
-If you come across any bugs or issues while using PlaySho, please report them on our [GitHub Issues](https://github.com/your-username/playsho/issues) page. Make sure to provide detailed information about the issue, including steps to reproduce and your environment.
+If you come across any bugs or issues while using PlaySho, please report them on our [GitHub Issues](https://github.com/behnamnasehi/playsho/issues) page. Make sure to provide detailed information about the issue, including steps to reproduce and your environment.
 
 ### 2. Feature Requests
 
-Have an idea for a new feature or improvement? Feel free to share it with us on our [GitHub Issues](https://github.com/your-username/playsho/issues) page. We welcome your suggestions and will consider them for future updates.
+Have an idea for a new feature or improvement? Feel free to share it with us on our [GitHub Issues](https://github.com/behnamnasehi/playsho/issues) page. We welcome your suggestions and will consider them for future updates.
 
 ### 3. Code Contributions
 
@@ -18,7 +18,7 @@ For developers interested in contributing code to PlaySho, follow these steps:
 
 #### Fork the Repository
 
-1. Click on the "Fork" button at the top of the [PlaySho repository](https://github.com/your-username/playsho) to create your fork.
+1. Click on the "Fork" button at the top of the [PlaySho repository](https://github.com/behnamnasehi/playsho) to create your fork.
 
 #### Clone Your Fork
 
@@ -27,7 +27,7 @@ Fork the repository to your GitHub account by clicking on the "Fork" button on t
 Next, clone your fork to your local machine using the following command:
 
 ```bash
-git clone https://github.com/your-username/playsho.git
+git clone https://github.com/behnamnasehi/playsho.git
 
 cd playsho
 ```
