@@ -64,8 +64,8 @@ Visit the Pull Requests page in your repository and click on "New Pull Request."
 ### 4. Documentation
 Improving documentation is another valuable way to contribute. If you find areas where documentation can be enhanced or if you have written guides, feel free to submit a pull request.
 
-### Code of Conduct
-Please review our Code of Conduct before contributing. We aim to create a welcoming and inclusive community.
+### 5. Design Contributions
+Designers are also welcome to contribute to the project. Whether it's enhancing the user interface, creating graphics, or improving overall design aesthetics, your contributions are appreciated.
 
 ### License
 By contributing to PlaySho, you agree that your contributions will be licensed under the Your License Name license.
