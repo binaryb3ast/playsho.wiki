@@ -38,6 +38,4 @@ This project is licensed under the [Apache License 2.0](https://github.com/behna
 
 Feel free to reach out for questions or feedback:
 
-* Email: [Gmail](behnammnasehi@gmail.com)
 * Twitter: [Click here to open my twitter](https://twitter.com/binarybeastt)
-* LinkedIn: [Click here to open my linkedIn](https://www.linkedin.com/in/behnamnasehi/)
