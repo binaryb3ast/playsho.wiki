@@ -23,16 +23,16 @@ Transform your movie nights into a cinematic experience with PlaySho! Watch a si
 ## Getting Started
 
 ```bash
-git clone https://github.com/behnamnasehi/playsho.git
+git clone https://github.com/binaryb3ast/playsho.git
 ```
 
 ## Contributing
 
-We encourage contributions from everyone, whether you are a developer, designer, tester, or enthusiast. [Here are the link you can contribute.](https://github.com/behnamnasehi/playsho/wiki/Contributing)
+We encourage contributions from everyone, whether you are a developer, designer, tester, or enthusiast. [Here are the link you can contribute.](https://github.com/binaryb3ast/playsho/wiki/Contributing)
 
 ## License
 
-This project is licensed under the [Apache License 2.0](https://github.com/behnamnasehi/playsho/blob/master/LICENSE) License - see the [LICENSE.md](https://github.com/behnamnasehi/playsho/blob/master/LICENSE) file for details.
+This project is licensed under the [Apache License 2.0](https://github.com/binaryb3ast/playsho/blob/master/LICENSE) License - see the [LICENSE.md](https://github.com/binaryb3ast/playsho/blob/master/LICENSE) file for details.
 
 ## Contact Information
 
